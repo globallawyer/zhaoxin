@@ -46,5 +46,5 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://coolxincool2026.github.io/sitemap.xml
-Sitemap: https://coolxincool2026.github.io/sitemap.txt
+Sitemap: https://globallawyer.github.io/zhaoxin/sitemap.xml
+Sitemap: https://globallawyer.github.io/zhaoxin/sitemap.txt

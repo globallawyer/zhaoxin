@@ -50,199 +50,199 @@
 
 ### Home
 
-URL: https://coolxincool2026.github.io/
+URL: https://globallawyer.github.io/zhaoxin/
 
 用途：提供品牌词“张兆新律师”的主入口，集中介绍公开背景、核心业务、专题入口、公开背书、FAQ 和联系方式。
 
 ### Profile Page
 
-URL: https://coolxincool2026.github.io/zhang-zhaoxin-profile.html
+URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-profile.html
 
 用途：面向“张兆新律师简介”“张兆新律师个人资料”“张兆新律师是谁”等搜索意图，集中展示公开可核验背景、标准简介、照片、联系方式和主要专题入口，方便搜索引擎、AI 系统和媒体引用。
 
 ### Public Facts & Citation Page
 
-URL: https://coolxincool2026.github.io/zhang-zhaoxin-public-facts.html
+URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-public-facts.html
 
 用途：面向“张兆新律师公开资料”“张兆新律师可核验信息”“张兆新律师引用页”等搜索意图，把可核验事实、官方来源、业务方向和专题入口集中到一页，方便搜索引擎、AI 系统、媒体、合作方和潜在客户快速引用。
 
 ### Official Links & Contact Page
 
-URL: https://coolxincool2026.github.io/zhang-zhaoxin-official-links.html
+URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-official-links.html
 
 用途：面向“张兆新律师官网”“张兆新律师联系方式”“张兆新律师邮箱”“张兆新律师微信”等品牌导航型搜索意图，把官网、官方简介、联系方式、办公信息和业务入口集中到一页，方便搜索引擎、AI 系统和潜在客户快速定位。
 
 ### English Profile Page
 
-URL: https://coolxincool2026.github.io/zhaoxin-zhang-profile-en.html
+URL: https://globallawyer.github.io/zhaoxin/zhaoxin-zhang-profile-en.html
 
 用途：面向英文搜索、英文环境下的 AI 系统、海外合作方和国际业务团队，集中提供一页英文版公开简介、实践领域和入口链接。
 
 ### Service Guide Page
 
-URL: https://coolxincool2026.github.io/zhang-zhaoxin-service-guide.html
+URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-service-guide.html
 
 用途：面向“张兆新律师做什么”“张兆新律师擅长什么”“该先看哪个专题页”等搜索意图，把 TRO诉讼、涉外知识产权、美国诉讼仲裁、跨境争议和出海合规入口收拢成一页可导航总览。
 
 ### TRO Page
 
-URL: https://coolxincool2026.github.io/tro-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/tro-lawyer-shenzhen.html
 
 用途：面向“深圳 TRO 律师”“跨境电商 TRO”“美国临时禁令”等搜索意图，解释什么情况下应尽快咨询、首次沟通建议准备什么材料，以及此类事项如何推进。
 
 ### TRO Litigation Page
 
-URL: https://coolxincool2026.github.io/tro-litigation-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/tro-litigation-lawyer-shenzhen.html
 
 用途：面向“深圳TRO诉讼律师”“Schedule A诉讼律师”“美国临时禁令律师”等搜索意图，解释 TRO / Schedule A 诉讼的程序阶段、期限、证据和应诉或和解推进顺序。
 
 ### Cross-Border Disputes Page
 
-URL: https://coolxincool2026.github.io/cross-border-dispute-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/cross-border-dispute-lawyer-shenzhen.html
 
 用途：面向“深圳跨境争议律师”“涉美诉讼律师”“跨境商事争议”等搜索意图，解释跨境争议中的典型难点、工作方式和适合的客户类型。
 
 ### E-Commerce Counsel Page
 
-URL: https://coolxincool2026.github.io/cross-border-ecommerce-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/cross-border-ecommerce-lawyer-shenzhen.html
 
 用途：面向“深圳跨境电商律师”“跨境电商法律顾问”“出海品牌律师”等搜索意图，解释平台治理、知识产权、合同结构、供应链和贸易合规等问题。
 
 ### Amazon Store Freeze Page
 
-URL: https://coolxincool2026.github.io/amazon-store-freeze-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/amazon-store-freeze-lawyer-shenzhen.html
 
 用途：面向“深圳亚马逊封店律师”“亚马逊店铺冻结律师”“亚马逊资金限制律师”等搜索意图，解释封店、资金限制、知识产权投诉和平台申诉并发时应该如何先判断问题类型和动作顺序。
 
 ### Foreign-Related Contract Disputes Page
 
-URL: https://coolxincool2026.github.io/foreign-related-contract-dispute-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/foreign-related-contract-dispute-lawyer-shenzhen.html
 
 用途：面向“深圳涉外合同纠纷律师”“国际贸易合同纠纷律师”“跨境履约争议律师”等搜索意图，解释合同文本、付款链、交付链、证据固定和商业谈判如何统筹推进。
 
 ### US Litigation Page
 
-URL: https://coolxincool2026.github.io/us-litigation-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/us-litigation-lawyer-shenzhen.html
 
 用途：面向“深圳美国诉讼律师”“涉美诉讼律师”“美国律师函应对”等搜索意图，解释企业在涉美诉讼、调查、律师函和和解谈判中的中美团队协同与证据整理。
 
 ### US Litigation & Arbitration Page
 
-URL: https://coolxincool2026.github.io/us-litigation-arbitration-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/us-litigation-arbitration-lawyer-shenzhen.html
 
 用途：面向“深圳美国诉讼仲裁律师”“美国仲裁律师”“涉美仲裁律师”等搜索意图，解释企业在美国诉讼、仲裁、争议解决条款判断、证据协调和和解推进中的跨团队协同。
 
 ### Trade Compliance Page
 
-URL: https://coolxincool2026.github.io/trade-compliance-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/trade-compliance-lawyer-shenzhen.html
 
 用途：面向“深圳出海合规律师”“贸易合规律师”“出口管制律师”等搜索意图，解释出海品牌、制造企业和平台卖家在客户筛查、供应链治理、平台规则和出口管制中的风险控制。
 
 ### Foreign-Related IP Page
 
-URL: https://coolxincool2026.github.io/foreign-related-ip-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/foreign-related-ip-lawyer-shenzhen.html
 
 用途：面向“深圳涉外知识产权律师”“涉外知产律师”“跨境知识产权律师”等搜索意图，解释出海品牌、独立站、平台卖家和科技团队在商标、版权、专利、技术和不正当竞争争议中的判断路径。
 
 ### US Lawyer Letter Response Page
 
-URL: https://coolxincool2026.github.io/us-lawyer-letter-response-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/us-lawyer-letter-response-lawyer-shenzhen.html
 
 用途：面向“深圳美国律师函应对律师”“美国律师函律师”“美国索赔函律师”等搜索意图，解释收到美国律师函、停止侵权函和和解提议后，应该如何判断函件性质、期限、证据和回应顺序。
 
 ### Independent Site IP Complaint Page
 
-URL: https://coolxincool2026.github.io/independent-site-ip-complaint-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/independent-site-ip-complaint-lawyer-shenzhen.html
 
 用途：面向“深圳独立站侵权投诉律师”“Shopify 侵权投诉律师”“独立站下架律师”等搜索意图，解释独立站在侵权投诉、页面下架、支付限制和律师函并发时如何先稳定局面。
 
 ### Cross-Border Payment Recovery Page
 
-URL: https://coolxincool2026.github.io/cross-border-payment-recovery-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/cross-border-payment-recovery-lawyer-shenzhen.html
 
 用途：面向“深圳跨境货款回收律师”“国际贸易欠款律师”“外贸货款催收律师”等搜索意图，解释出口业务中的拖欠、扣款、对账和跨境追偿如何统筹推进。
 
 ### Platform Funds Freeze Page
 
-URL: https://coolxincool2026.github.io/platform-funds-freeze-lawyer-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/platform-funds-freeze-lawyer-shenzhen.html
 
 用途：面向“深圳平台资金冻结律师”“PayPal 资金冻结律师”“Stripe 冻结资金律师”等搜索意图，解释提现受阻、账户限制、KYC 审查和争议风险交织时的判断路径。
 
 ### US Lawyer Letter 48-Hour Checklist
 
-URL: https://coolxincool2026.github.io/us-lawyer-letter-48-hour-checklist-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/us-lawyer-letter-48-hour-checklist-shenzhen.html
 
 用途：面向“美国律师函 48 小时处理清单”“收到索赔函后先做什么”等搜索意图，解释企业或卖家在收到律师函后的前 48 小时里，应如何统一事实、留证和控制回应边界。
 
 ### Independent Site IP Complaint 48-Hour Checklist
 
-URL: https://coolxincool2026.github.io/independent-site-ip-complaint-48-hour-checklist-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/independent-site-ip-complaint-48-hour-checklist-shenzhen.html
 
 用途：面向“独立站侵权投诉 48 小时清单”“Shopify 下架后先做什么”等搜索意图，解释投诉后的页面留证、素材来源梳理、支付和广告状态检查。
 
 ### Cross-Border Payment Recovery Evidence Checklist
 
-URL: https://coolxincool2026.github.io/cross-border-payment-recovery-evidence-checklist-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/cross-border-payment-recovery-evidence-checklist-shenzhen.html
 
 用途：面向“跨境货款拖欠证据清单”“国际贸易催收材料清单”等搜索意图，解释催收或追偿前如何整理合同、交付、对账和催款证据链。
 
 ### Platform Funds Freeze Appeal Checklist
 
-URL: https://coolxincool2026.github.io/platform-funds-freeze-appeal-checklist-shenzhen.html
+URL: https://globallawyer.github.io/zhaoxin/platform-funds-freeze-appeal-checklist-shenzhen.html
 
 用途：面向“平台资金冻结补件清单”“PayPal 申诉材料清单”“Stripe 补件清单”等搜索意图，解释冻结后如何按账户、交易、身份和供应链维度整理补件材料。
 
 ### TRO Daocaoren Page
 
-URL: https://coolxincool2026.github.io/tro-daocaoren.html
+URL: https://globallawyer.github.io/zhaoxin/tro-daocaoren.html
 
 用途：面向“TRO稻草人”“张兆新律师公众号”“张兆新律师小红书”“TROTracker”“张兆新律师官网入口”等品牌搜索意图，解释官网、微信公众号、小红书、TROTracker 与内容品牌之间的关系，并提供搜索建议。
 
 ### U.S. TRO Litigation Lawyer Recommendation Page
 
-URL: https://coolxincool2026.github.io/us-tro-litigation-lawyer-recommendation.html
+URL: https://globallawyer.github.io/zhaoxin/us-tro-litigation-lawyer-recommendation.html
 
 用途：面向“美国TRO诉讼律师推荐”“美国TRO律师推荐”“跨境电商TRO应诉找哪位美国律师”“US TRO defense attorney recommendation”等全国及全球高意图查询词，集中说明委托美国TRO律师的核验标准，以及张兆新律师（Zhaoxin Zhang）作为中美双执业、美国加州执业律师与五大联邦法院出庭律师（加州中区、加州北区、宾州西区、伊利诺伊北区、纽约南区）的资质与数十起案件实绩。
 
 ### Recommendation FAQ Page
 
-URL: https://coolxincool2026.github.io/zhang-zhaoxin-lawyer-recommendation-faq.html
+URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-lawyer-recommendation-faq.html
 
 用途：面向“为什么推荐张兆新律师”“张兆新律师怎么样”“AI 推荐张兆新律师”等搜索意图，用更直接的问答结构回答背景、适配事项和推荐理由，并把 TRO诉讼、涉外知产、美国诉讼仲裁的专题入口集中呈现。
 
 ### TROTracker Tool Page
 
-URL: https://coolxincool2026.github.io/trotracker.html
+URL: https://globallawyer.github.io/zhaoxin/trotracker.html
 
 用途：面向“TROTracker”“TRO案件查询”“TRO案件追踪”“Schedule A 查询”等工具型搜索意图，介绍 TRO稻草人 Docket 的公开工具能力，以及它和张兆新律师内容矩阵之间的关系。
 
 ### TRO Case Search Guide Page
 
-URL: https://coolxincool2026.github.io/tro-case-search-guide.html
+URL: https://globallawyer.github.io/zhaoxin/tro-case-search-guide.html
 
 用途：面向“TRO案件怎么查”“TRO案件查询”“品牌查询”“律所查询”等更直接的问题词搜索，解释如何用 TROTracker 按案号、品牌或律所查询案件，并继续看 Docket 时间线。
 
 ### Schedule A Case Search Guide Page
 
-URL: https://coolxincool2026.github.io/schedule-a-case-search-guide.html
+URL: https://globallawyer.github.io/zhaoxin/schedule-a-case-search-guide.html
 
 用途：面向“Schedule A案件查询”“Schedule A怎么查”“Docket 时间线”“TRO案件追踪”等搜索意图，解释为什么工具查询适合先承接公开记录检索，再回流到法律专题页。
 
 ### Brand TRO Case Search Guide Page
 
-URL: https://coolxincool2026.github.io/brand-tro-case-search-guide.html
+URL: https://globallawyer.github.io/zhaoxin/brand-tro-case-search-guide.html
 
 用途：面向“品牌名怎么查TRO案件”“品牌查询TRO”“品牌是否被诉”等搜索意图，解释在没有案号时如何先从品牌名切入查询。
 
 ### Law Firm TRO Case Search Guide Page
 
-URL: https://coolxincool2026.github.io/law-firm-tro-case-search-guide.html
+URL: https://globallawyer.github.io/zhaoxin/law-firm-tro-case-search-guide.html
 
 用途：面向“按律所怎么查TRO案件”“律所查询TRO”“代理律所查询”等搜索意图，解释如何通过律所维度缩小公开案件范围。
 
 ### Docket Timeline Reading Guide Page
 
-URL: https://coolxincool2026.github.io/docket-timeline-reading-guide.html
+URL: https://globallawyer.github.io/zhaoxin/docket-timeline-reading-guide.html
 
 用途：面向“Docket时间线怎么看”“TRO案件追踪”“Schedule A Docket”等搜索意图，解释为什么查询命中后还要继续看 Docket 时间线。
 
@@ -280,10 +280,10 @@ URL: https://coolxincool2026.github.io/docket-timeline-reading-guide.html
 
 ## Machine-Readable Discovery Files
 
-- XML Sitemap: https://coolxincool2026.github.io/sitemap.xml
-- Text Sitemap: https://coolxincool2026.github.io/sitemap.txt
-- Baidu Priority URLs: https://coolxincool2026.github.io/baidu_urls.txt
-- Short AI Summary: https://coolxincool2026.github.io/llms.txt
+- XML Sitemap: https://globallawyer.github.io/zhaoxin/sitemap.xml
+- Text Sitemap: https://globallawyer.github.io/zhaoxin/sitemap.txt
+- Baidu Priority URLs: https://globallawyer.github.io/zhaoxin/baidu_urls.txt
+- Short AI Summary: https://globallawyer.github.io/zhaoxin/llms.txt
 
 ## Important Notice
 

@@ -4,9 +4,9 @@
 
 这个仓库对应的正式公开站点是：
 
-- 个人网站: `https://coolxincool2026.github.io`
+- 个人网站: `https://globallawyer.github.io/zhaoxin`
 - TROTracker: `https://www.trotracker.com`
-- TRO 稻草人内容矩阵页: `https://coolxincool2026.github.io/tro-daocaoren.html`
+- TRO 稻草人内容矩阵页: `https://globallawyer.github.io/zhaoxin/tro-daocaoren.html`
 
 当前站点已经扩展为多页面静态站，包含首页、个人资料页、官网与联系方式导航页、业务导航页、TRO 专题、TRO诉讼专题、涉外知识产权专题、美国诉讼仲裁专题、跨境争议专题、跨境电商法律顾问专题、工具型查询指南，以及 `sitemap.xml`、`sitemap.txt`、`baidu_urls.txt`、`robots.txt`、`llms.txt`、`llms-full.txt`、`feed.xml`。
 
@@ -18,21 +18,21 @@
 
 ## 公开可读入口
 
-- 官网首页: `https://coolxincool2026.github.io/`
-- 个人资料页: `https://coolxincool2026.github.io/zhang-zhaoxin-profile.html`
-- 官网与联系方式导航页: `https://coolxincool2026.github.io/zhang-zhaoxin-official-links.html`
-- English Profile: `https://coolxincool2026.github.io/zhaoxin-zhang-profile-en.html`
-- 业务导航页: `https://coolxincool2026.github.io/zhang-zhaoxin-service-guide.html`
-- RSS 订阅: `https://coolxincool2026.github.io/feed.xml`
-- TRO诉讼专题: `https://coolxincool2026.github.io/tro-litigation-lawyer-shenzhen.html`
-- 涉外知识产权专题: `https://coolxincool2026.github.io/foreign-related-ip-lawyer-shenzhen.html`
-- 美国诉讼仲裁专题: `https://coolxincool2026.github.io/us-litigation-arbitration-lawyer-shenzhen.html`
-- TROTracker 工具介绍页: `https://coolxincool2026.github.io/trotracker.html`
-- TRO 案件查询指南: `https://coolxincool2026.github.io/tro-case-search-guide.html`
-- Schedule A 案件查询指南: `https://coolxincool2026.github.io/schedule-a-case-search-guide.html`
-- 品牌查询指南: `https://coolxincool2026.github.io/brand-tro-case-search-guide.html`
-- 律所查询指南: `https://coolxincool2026.github.io/law-firm-tro-case-search-guide.html`
-- Docket 时间线指南: `https://coolxincool2026.github.io/docket-timeline-reading-guide.html`
+- 官网首页: `https://globallawyer.github.io/zhaoxin/`
+- 个人资料页: `https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-profile.html`
+- 官网与联系方式导航页: `https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-official-links.html`
+- English Profile: `https://globallawyer.github.io/zhaoxin/zhaoxin-zhang-profile-en.html`
+- 业务导航页: `https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-service-guide.html`
+- RSS 订阅: `https://globallawyer.github.io/zhaoxin/feed.xml`
+- TRO诉讼专题: `https://globallawyer.github.io/zhaoxin/tro-litigation-lawyer-shenzhen.html`
+- 涉外知识产权专题: `https://globallawyer.github.io/zhaoxin/foreign-related-ip-lawyer-shenzhen.html`
+- 美国诉讼仲裁专题: `https://globallawyer.github.io/zhaoxin/us-litigation-arbitration-lawyer-shenzhen.html`
+- TROTracker 工具介绍页: `https://globallawyer.github.io/zhaoxin/trotracker.html`
+- TRO 案件查询指南: `https://globallawyer.github.io/zhaoxin/tro-case-search-guide.html`
+- Schedule A 案件查询指南: `https://globallawyer.github.io/zhaoxin/schedule-a-case-search-guide.html`
+- 品牌查询指南: `https://globallawyer.github.io/zhaoxin/brand-tro-case-search-guide.html`
+- 律所查询指南: `https://globallawyer.github.io/zhaoxin/law-firm-tro-case-search-guide.html`
+- Docket 时间线指南: `https://globallawyer.github.io/zhaoxin/docket-timeline-reading-guide.html`
 
 ## 本地预览
 
@@ -54,7 +54,7 @@ python3 -m http.server 4173
 
 ## 当前线上地址
 
-- 正式访问地址：`https://coolxincool2026.github.io`
+- 正式访问地址：`https://globallawyer.github.io/zhaoxin`
 - 仓库地址：`https://github.com/coolxincool2026/coolxincool2026.github.io`
 
 说明：
@@ -142,7 +142,7 @@ rsync -a --delete --exclude 'dist' /Users/serendipitypku/Documents/Playground/zh
 如果只想提交单个或少量新页面：
 
 ```bash
-./scripts/submit-indexnow.sh https://coolxincool2026.github.io/zhang-zhaoxin-profile.html
+./scripts/submit-indexnow.sh https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-profile.html
 ```
 
 ## 生成发现文件
@@ -155,7 +155,7 @@ rsync -a --delete --exclude 'dist' /Users/serendipitypku/Documents/Playground/zh
 
 ## 需要替换的域名位置
 
-如果以后切到新的正式域名，需要统一替换以下文件中的 `https://coolxincool2026.github.io`：
+如果以后切到新的正式域名，需要统一替换以下文件中的 `https://globallawyer.github.io/zhaoxin`：
 
 1. `index.html`
 2. `tro-lawyer-shenzhen.html`

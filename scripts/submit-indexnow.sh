@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-DEFAULT_DOMAIN="https://coolxincool2026.github.io"
+DEFAULT_DOMAIN="https://globallawyer.github.io/zhaoxin"
 DEFAULT_KEY_FILE="$ROOT_DIR/e634e3d6-7cdb-4d6a-99b7-bd32bf291f91.txt"
 INDEXNOW_ENDPOINT="${INDEXNOW_ENDPOINT:-https://api.indexnow.org/indexnow}"
 DOMAIN="${INDEXNOW_DOMAIN:-$DEFAULT_DOMAIN}"
@@ -20,7 +20,7 @@ Behavior:
   - If no URLs are provided, submit every URL listed in ../sitemap.xml.
 
 Environment variables:
-  INDEXNOW_DOMAIN      Override the canonical host, default https://coolxincool2026.github.io
+  INDEXNOW_DOMAIN      Override the canonical host, default https://globallawyer.github.io/zhaoxin
   INDEXNOW_KEY_FILE    Override the key file path
   INDEXNOW_KEY         Override the key value
   INDEXNOW_ENDPOINT    Override the endpoint, default https://api.indexnow.org/indexnow

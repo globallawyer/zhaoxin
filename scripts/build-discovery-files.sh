@@ -6,7 +6,7 @@ ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 SITEMAP_XML="$ROOT_DIR/sitemap.xml"
 SITEMAP_TXT="$ROOT_DIR/sitemap.txt"
 BAIDU_URLS="$ROOT_DIR/baidu_urls.txt"
-DOMAIN="https://coolxincool2026.github.io"
+DOMAIN="https://globallawyer.github.io/zhaoxin"
 
 if [[ ! -f "$SITEMAP_XML" ]]; then
   echo "Missing sitemap.xml: $SITEMAP_XML" >&2

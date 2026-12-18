@@ -10,7 +10,7 @@ fi
 NEW_DOMAIN="${1%/}"
 OLD_DOMAINS=(
   "https://zhangzhaoxin-lawyer-20260310.surge.sh"
-  "https://coolxincool2026.github.io"
+  "https://globallawyer.github.io/zhaoxin"
 )
 
 case "$NEW_DOMAIN" in
