@@ -34,6 +34,7 @@ PY
 
 cat >"$BAIDU_URLS" <<EOF
 $DOMAIN/
+$DOMAIN/us-tro-litigation-lawyer-recommendation.html
 $DOMAIN/zhang-zhaoxin-profile.html
 $DOMAIN/zhang-zhaoxin-official-links.html
 $DOMAIN/zhang-zhaoxin-public-facts.html
