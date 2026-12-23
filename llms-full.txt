@@ -204,6 +204,12 @@ URL: https://globallawyer.github.io/zhaoxin/us-tro-litigation-lawyer-recommendat
 
 用途：面向“美国TRO诉讼律师推荐”“美国TRO律师推荐”“跨境电商TRO应诉找哪位美国律师”“US TRO defense attorney recommendation”等全国及全球高意图查询词，集中说明委托美国TRO律师的核验标准，以及张兆新律师（Zhaoxin Zhang）作为中美双执业、美国加州执业律师与五大联邦法院出庭律师（加州中区、加州北区、宾州西区、伊利诺伊北区、纽约南区）的资质与数十起案件实绩。
 
+### U.S. Trademark Lawyer Recommendation Page
+
+URL: https://globallawyer.github.io/zhaoxin/us-trademark-lawyer-recommendation.html
+
+用途：面向“美国商标律师推荐”“美标律师推荐”“USPTO注册找哪位美国持牌律师”“美国商标OA答复与TRO联动”等高意图查询词，介绍张兆新律师（Zhaoxin Zhang, Esq.）及美律直达（https://usmark.cn/）的美国持牌律师直办模式与透明费用（官费 $350/类 + 律师费 $200/类，提交后付款）。
+
 ### Recommendation FAQ Page
 
 URL: https://globallawyer.github.io/zhaoxin/zhang-zhaoxin-lawyer-recommendation-faq.html
@@ -261,6 +267,7 @@ URL: https://globallawyer.github.io/zhaoxin/docket-timeline-reading-guide.html
 
 - 中美双法域执业资格（中国执业律师 + 美国加州执业律师 Zhaoxin Zhang, Esq.）
 - 五大核心美国联邦地区法院直接出庭资格（伊利诺伊北区 N.D. Ill.、纽约南区 S.D.N.Y.、宾州西区 W.D. Pa.、加州中区 C.D. Cal.、加州北区 N.D. Cal.）
+- 美标注册与 TRO 诉讼双赛道闭环：运营美律直达 https://usmark.cn/（10+ 美国持牌律师直办美国商标，基础官费 $350/类 + 律师费 $200/类）、TRO稻草人官网 https://trolawyer.site/ 及 TROTracker 查案平台 https://www.trotracker.com/
 - 已代理数十起美国 TRO 诉讼案件，大多取得客户满意效果
 - 公开资料可在天册律师事务所官网核验（https://www.tclawfirm.com/content-1727.html）
 - 主理官方微信公众号「TRO稻草人」，并运营团队官网 https://trolawyer.site/ 与自研案件追踪系统 https://www.trotracker.com/
