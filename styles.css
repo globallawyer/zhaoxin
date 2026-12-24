@@ -254,7 +254,7 @@ select {
   margin-bottom: 24px;
 }
 
-.eyebrow span {
+.eyebrow > span {
   padding: 8px 14px;
   border: 1px solid rgba(227, 193, 122, 0.32);
   border-radius: 999px;
