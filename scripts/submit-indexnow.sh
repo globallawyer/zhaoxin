@@ -70,17 +70,19 @@ fi
 PAYLOAD="$(
   python3 - <<'PY' "$DOMAIN" "$KEY" "$KEY_FILE" "${URLS[@]}"
 import json
-import os
+from urllib.parse import urlsplit
 import sys
 from pathlib import Path
 
 domain = sys.argv[1]
 key = sys.argv[2]
 key_file = Path(sys.argv[3]).name
-urls = sys.argv[4:]
+urls = list(dict.fromkeys(sys.argv[4:]))
+if not all(url.startswith(domain.rstrip("/") + "/") for url in urls):
+    raise SystemExit("Every URL must be within the verified site path")
 
 payload = {
-    "host": domain.replace("https://", "").replace("http://", ""),
+    "host": urlsplit(domain).hostname,
     "key": key,
     "keyLocation": f"{domain}/{key_file}",
     "urlList": urls,
@@ -90,11 +92,11 @@ print(json.dumps(payload, ensure_ascii=False))
 PY
 )"
 
-curl -fsS \
+curl -sS --fail-with-body -w "IndexNow HTTP %{http_code}\n" \
   --connect-timeout 10 \
   --max-time 30 \
   -H "Content-Type: application/json; charset=utf-8" \
   --data "$PAYLOAD" \
-  "$INDEXNOW_ENDPOINT" >/dev/null
+  "$INDEXNOW_ENDPOINT"
 
 echo "Submitted ${#URLS[@]} URLs to IndexNow via $INDEXNOW_ENDPOINT"

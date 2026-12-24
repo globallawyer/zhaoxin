@@ -24,22 +24,14 @@ const copyMessages = {
 
 const metaByLanguage = {
   zh: {
-    lang: "zh-CN",
-    title: "张兆新律师 | 深圳涉外争议、TRO诉讼、涉外知产与美国诉讼仲裁律师 | 天册律师事务所",
-    description:
-      "张兆新律师，天册律师事务所深圳办公室合伙人，中国及美国加州执业律师，聚焦跨境争议、TRO诉讼、涉外知识产权、美国诉讼仲裁、跨境电商与交易合规。公开内容矩阵涵盖官网、TRO稻草人公众号、小红书和 TROTracker 工具。",
-    ogTitle: "张兆新律师 | 深圳涉外争议、TRO诉讼、涉外知产与美国诉讼仲裁律师",
-    ogDescription:
-      "天册律师事务所深圳办公室合伙人，中国及美国加州执业律师。聚焦跨境争议、TRO诉讼、涉外知识产权、美国诉讼仲裁、跨境电商与交易合规。"
+    lang: "zh-CN", title: document.title, description: metaDescription?.content,
+    ogTitle: ogTitle?.content, ogDescription: ogDescription?.content
   },
   en: {
-    lang: "en",
-    title: "Zhaoxin Zhang | Shenzhen Cross-Border Disputes, TRO Litigation, Foreign-Related IP and U.S. Litigation / Arbitration Counsel",
-    description:
-      "Zhaoxin Zhang is a partner at the Shenzhen office of T&C Law Firm, admitted in both China and California, with public practice areas spanning cross-border disputes, TRO litigation, foreign-related IP, U.S. litigation / arbitration, e-commerce and compliance.",
-    ogTitle: "Zhaoxin Zhang | Cross-Border Disputes, TRO Litigation, Foreign-Related IP and U.S. Litigation / Arbitration Counsel",
-    ogDescription:
-      "Public site for Zhaoxin Zhang covering cross-border disputes, TRO litigation, foreign-related IP, U.S. litigation / arbitration, e-commerce and compliance."
+    lang: "en", title: "Zhaoxin Zhang | U.S. TRO Litigation and Trademark Counsel",
+    description: "Zhaoxin Zhang, partner at T&C Law Firm in Shenzhen, advises on U.S. TROs, Schedule A litigation and USPTO trademark matters. California Bar #357667.",
+    ogTitle: "Zhaoxin Zhang | U.S. TRO Litigation and Trademark Counsel",
+    ogDescription: "China and California attorney advising cross-border sellers and brands on U.S. litigation and trademarks."
   }
 };
 
